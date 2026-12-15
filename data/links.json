@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "displayName": "๔г. 🐲๔гคς๏☯๖๏гg⚠",
+    "plainName": "Dr. Draco Borg",
+    "handle": "@doctordracoborg",
+    "handleHref": "https://www.tiktok.com/@doctordracoborg",
+    "tagline": "Through closing one's mind and routines, all people become machine's.",
+    "siteName": "Draco Borg's Hord",
+    "url": "https://draco-borgs-hord.net/",
+    "avatar": "/assets/avatar.jpg",
+    "description": "Official links for Dr. Draco Borg: the fund, TikTok, three YouTube channels, and X. Draco Borg's Hord."
+  },
+  "sections": [
+    {
+      "id": "support",
+      "title": "Support",
+      "links": [
+        {
+          "label": "Dr.🐲Draco☯Borg's⚠spot.fund💸",
+          "href": "https://spot.fund/MusicJourneyForward",
+          "platform": "spotfund"
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "title": "TikTok",
+      "links": [
+        {
+          "label": "Dr.🐲Draco☯Borg's⚠TickTok⏱️",
+          "href": "https://www.tiktok.com/@doctordracoborg",
+          "platform": "tiktok"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "links": [
+        {
+          "label": "Dr.🐲Draco☯Borg's⚠Voice🔊",
+          "href": "https://www.youtube.com/@dr.dracoborgsvoice",
+          "platform": "youtube",
+          "channelId": "UCKyIk5pziSHjPnjiHP1U4PQ"
+        },
+        {
+          "label": "Dr.🐲Draco☯Borg's⚠Games🕹️",
+          "href": "https://www.youtube.com/@dr.dracoborggames",
+          "platform": "youtube",
+          "channelId": "UC74wNFrwrd9NqKRq5jrTjag"
+        },
+        {
+          "label": "Dr.🐲Drena☯Borg⚠youtube",
+          "href": "https://www.youtube.com/@Dr_Drena_Borg",
+          "platform": "youtube",
+          "channelId": "UCwXsbr9HCq_0bYUjya3nmlA"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "title": "X",
+      "links": [
+        {
+          "label": "Draco_Borg_X",
+          "href": "https://x.com/Draco_Borg",
+          "platform": "x"
+        }
+      ]
+    }
+  ]
+}
